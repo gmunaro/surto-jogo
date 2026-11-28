@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como instalar o Surto</title>
+<meta name="description" content="Passo a passo para instalar o Surto no Windows, pelo teste fechado da Google Play ou pelo APK direto no Android, e o que fazer se algo der errado.">
+<meta name="theme-color" content="#0A1114">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://gmunaro.github.io/surto-jogo/instalar.html">
+<meta property="og:title" content="Como instalar o Surto">
+<meta property="og:description" content="Windows, Google Play (teste fechado) e APK direto: o passo a passo, os avisos de segurança e como conferir o arquivo.">
+<meta property="og:image" content="https://gmunaro.github.io/surto-jogo/img/sp-160056-79728-surto.png">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="540">
+<link rel="stylesheet" href="estilo.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#principal">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="conteudo">
+    <a class="marca" href="./">Surto <small>nome provisório</small></a>
+    <nav aria-label="Páginas">
+      <ul class="menu">
+        <li><a href="./">Início</a></li>
+        <li><a href="./#baixar">Baixar</a></li>
+        <li><a href="instalar.html" aria-current="page">Como instalar</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal" class="conteudo texto">
+  <h1 class="acima-grande">Como instalar</h1>
+  <p>Escolha a sua plataforma. O jogo precisa de internet, porque entra no mapa-múndi do servidor, e o servidor só aceita a versão atual.</p>
+  <ul class="indice">
+    <li><a class="botao" href="#windows">Windows</a></li>
+    <li><a class="botao" href="#android-play">Android pela Play</a></li>
+    <li><a class="botao" href="#android-apk">Android por APK</a></li>
+  </ul>
+
+  <section class="secao" id="windows" aria-labelledby="t-windows">
+    <h2 id="t-windows">Windows</h2>
+    <p><span class="rotulo">Requisitos</span>Windows 10 ou 11, 64 bits. Placa de vídeo com Vulkan ou DirectX 12. Internet.</p>
+    <ol class="passos">
+      <li>Baixe o <a href="https://github.com/gmunaro/surto-jogo/releases/latest/download/Surto-Windows.zip">Surto-Windows.zip</a>.</li>
+      <li>Na pasta Downloads, clique com o botão direito no zip e escolha <span class="tela">Extrair tudo</span>. Não rode o jogo de dentro do zip.</li>
+      <li>Abra a pasta extraída e dê dois cliques em <span class="tela">Jogar Surto.bat</span>. Ele abre o <code>surto-motor.exe</code> já ligado ao servidor do mundo.</li>
+      <li>Se aparecer <span class="tela">O Windows protegeu o computador</span>, clique em <span class="tela">Mais informações</span> e depois em <span class="tela">Executar assim mesmo</span>.</li>
+    </ol>
+
+    <div class="aviso">
+      <h3>Por que o Windows avisa</h3>
+      <p>O SmartScreen avisa sobre programas novos que não têm assinatura digital. Essa assinatura vem de um certificado pago, e o <code>surto-motor.exe</code> não tem um. O aviso não quer dizer que o arquivo tem vírus. Se o antivírus bloquear o jogo, o motivo é o mesmo.</p>
+      <p>Para conferir que o zip é o desta página antes de abrir: abra o PowerShell na pasta onde está o zip e rode</p>
+      <div class="comando"><code>Get-FileHash .\Surto-Windows.zip -Algorithm SHA256</code></div>
+      <p>O número que sai tem de ser igual ao SHA-256 do Windows na <a href="./#windows">página inicial</a>.</p>
+      <dl class="dados">
+        <div data-sha="windows" hidden><dt>SHA-256 da versão atual</dt><dd></dd></div>
+      </dl>
+    </div>
+
+    <h3 class="acima">Para atualizar</h3>
+    <p>Baixe o zip novo e extraia por cima da pasta antiga.</p>
+  </section>
+
+  <section class="secao" id="android-play" aria-labelledby="t-play">
+    <h2 id="t-play">Android pela Google Play</h2>
+    <p>O app está num teste fechado. Para entrar, o e-mail da sua conta Google precisa estar na lista de testadores. Sem convite, use o <a href="#android-apk">APK direto</a>.</p>
+    <ol class="passos">
+      <li>No celular, abra o link do teste com a mesma conta Google que você usa na Play. <a data-play-link hidden href="./#play">Abrir o link do teste</a></li>
+      <li>Toque em <span class="tela">Aceitar convite</span> ou <span class="tela">Tornar-se testador</span>.</li>
+      <li>Toque em <span class="tela">baixar no Google Play</span> e depois em <span class="tela">Instalar</span>.</li>
+    </ol>
+    <p>Pode levar alguns minutos para o app aparecer na Play depois de aceitar. As atualizações chegam pela Play.</p>
+  </section>
+
+  <section class="secao" id="android-apk" aria-labelledby="t-apk">
+    <h2 id="t-apk">Android por APK</h2>
+    <p><span class="rotulo">Requisitos</span>Android 8 ou mais novo, celular de 64 bits (arm64). Internet.</p>
+    <ol class="passos">
+      <li>No celular, baixe o <a href="https://github.com/gmunaro/surto-jogo/releases/latest/download/Surto-Android.apk">Surto-Android.apk</a>.</li>
+      <li>Abra o arquivo baixado, pela notificação ou pelo app de arquivos.</li>
+      <li>O Android pede para permitir <span class="tela">instalar apps desconhecidos</span> para o navegador ou o app de arquivos. Permita só para esse app.</li>
+      <li>Toque em <span class="tela">Instalar</span>.</li>
+      <li>Se o Play Protect avisar sobre um app pouco conhecido, toque em <span class="tela">Mais detalhes</span> e depois em <span class="tela">Instalar assim mesmo</span>.</li>
+    </ol>
+    <dl class="dados">
+      <div data-sha="apk" hidden><dt>SHA-256 do APK atual</dt><dd></dd></div>
+    </dl>
+    <p class="acima">O APK do site e o app da Play são o mesmo app, com a mesma assinatura do Google. Quem instalou por um pode atualizar pelo outro.</p>
+    <h3>Para atualizar</h3>
+    <p>Baixe o APK novo e instale por cima. Os dados ficam.</p>
+  </section>
+
+  <section class="secao" id="primeira-abertura" aria-labelledby="t-primeira">
+    <h2 id="t-primeira">Primeira abertura</h2>
+    <p>O jogo abre no mapa-múndi.</p>
+    <p>No Android, ele pede a sua localização, aproximada ou precisa, para abrir o mapa onde você está. Negar também funciona: o jogo usa a cidade que o servidor deduz da sua conexão. No PC é sempre assim.</p>
+    <p>Escolha um lugar, um lado (<span class="lado-praga">Praga</span> ou <span class="lado-defesa">Defesa</span>) e entre.</p>
+  </section>
+
+  <section class="secao" id="problemas" aria-labelledby="t-problemas">
+    <h2 id="t-problemas">Problemas comuns</h2>
+    <h3>O jogo diz que a versão é antiga, ou o servidor recusa</h3>
+    <p>O servidor só aceita a versão atual. Baixe a versão nova na <a href="./#baixar">página inicial</a> e instale por cima.</p>
+    <h3>Tela preta no Windows</h3>
+    <p>Atualize o driver da placa de vídeo pelo site do fabricante e abra o jogo de novo.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="conteudo">
+    <ul>
+      <li><a href="./">Início</a></li>
+      <li><a href="instalar.html">Como instalar</a></li>
+      <li><a href="privacidade.html">Privacidade</a></li>
+      <li><a href="https://github.com/gmunaro/surto-jogo/releases">Releases</a></li>
+    </ul>
+    <p>Surto é nome provisório. Sem anúncios, sem conta, sem compras.</p>
+  </div>
+</footer>
+</body>
+</html>

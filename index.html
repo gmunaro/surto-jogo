@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surto: estratégia sobre surtos em cidades reais</title>
+<meta name="description" content="Surto é um jogo de estratégia em tempo real: uma pessoa espalha um patógeno numa cidade real, outra defende, e cada morador é simulado. Para Windows e Android.">
+<meta name="theme-color" content="#0A1114">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://gmunaro.github.io/surto-jogo/">
+<meta property="og:title" content="Surto: estratégia sobre surtos em cidades reais">
+<meta property="og:description" content="A Praga espalha, a Defesa segura. Cidades reais, cada morador simulado, num mapa-múndi só. Para Windows e Android.">
+<meta property="og:image" content="https://gmunaro.github.io/surto-jogo/img/sp-160056-79728-surto.png">
+<meta property="og:image:width" content="960">
+<meta property="og:image:height" content="540">
+<link rel="stylesheet" href="estilo.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#principal">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="conteudo">
+    <a class="marca" href="./">Surto <small>nome provisório</small></a>
+    <nav aria-label="Páginas">
+      <ul class="menu">
+        <li><a href="./" aria-current="page">Início</a></li>
+        <li><a href="#baixar">Baixar</a></li>
+        <li><a href="instalar.html">Como instalar</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="principal">
+  <section class="abertura conteudo">
+    <h1>Surto</h1>
+    <p class="lead">Estratégia em tempo real numa cidade real. Uma pessoa espalha um patógeno, a outra defende a cidade. Cada morador é simulado, prédio por prédio.</p>
+    <div class="acoes">
+      <a class="botao botao-principal" href="#baixar">Baixar</a>
+      <a class="botao" href="instalar.html">Como instalar</a>
+    </div>
+    <p class="versao">
+      <span data-versao-sem>Versão atual: veja as <a href="https://github.com/gmunaro/surto-jogo/releases">Releases</a>.</span>
+      <span data-versao-com hidden>Versão do cliente <span class="mono" data-v="versao"></span> · commit <span class="mono" data-v="commit"></span> · <span class="mono" data-v="data"></span></span>
+    </p>
+    <figure class="capa">
+      <img src="img/sp-160056-79728-surto.png" width="960" height="540" alt="Centro de São Paulo visto do alto, com prédios marrons e azuis foscos. Duas ruas estão tomadas por pontos rosa e vermelhos de infectados; no canto, o contador de infectados por estágio.">
+    </figure>
+  </section>
+
+  <section class="secao" aria-labelledby="o-jogo">
+    <div class="conteudo">
+      <h2 id="o-jogo">O jogo</h2>
+      <div class="blocos">
+        <article class="bloco">
+          <h3>Cidade real, gente contada</h3>
+          <p>O mapa vem de dados abertos. Cada morador de um pedaço da cidade é uma pessoa simulada, com casa, trabalho e rotina. Um chunk do centro de São Paulo tem 4,5 km² e de 54.000 a 133.000 pessoas.</p>
+        </article>
+        <article class="bloco marca-praga">
+          <h3><span class="lado-praga">Praga</span> contra <span class="lado-defesa">Defesa</span></h3>
+          <p>A Praga escolhe a origem do surto, gasta pontos de mutação e marca alvos. A Defesa decide isolamento, testagem, hospitais e barreiras, e mantém luz, água, comida e transporte com quem sobra.</p>
+        </article>
+        <article class="bloco">
+          <h3>O contágio sobe pelo prédio</h3>
+          <p>Cada prédio tem andares e apartamentos. O contágio passa pela família, pelo corredor, pela escada e pelo elevador. Abra o corte de um prédio e veja o estado de cada morador.</p>
+        </article>
+        <article class="bloco">
+          <h3>Cada patógeno muda o infectado</h3>
+          <p>Um infecta sem sintoma. Outro deixa a pessoa de cama. Outro a faz andar sem rumo, outro a torna agressiva, outro forma uma horda.</p>
+        </article>
+        <article class="bloco marca-defesa">
+          <h3>Um mapa-múndi só</h3>
+          <p>Não há sala nem fila. Escolha um lugar, um lado e entre. Se o outro lado já tem gente ali, a disputa é contra ela na hora. A primeira disputa de um lugar abre nas horas em que os dois lados têm chance; o mapa mostra a próxima.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="telas">
+    <div class="conteudo">
+      <h2 id="telas">Telas</h2>
+      <div class="galeria">
+        <figure>
+          <img src="img/sp-160056-79728-horda.png" width="960" height="540" loading="lazy" alt="De perto, uma esquina entre prédios tomada por figuras vermelhas e rosa: a horda avança pela rua.">
+          <figcaption>A horda numa esquina do centro de São Paulo.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/sp-160056-79728-corte.png" width="960" height="540" loading="lazy" alt="Um prédio de moradia selecionado, com borda clara, e o painel do corte à direita: 2 andares, 92 apartamentos, 120 moradores e a grade dos apartamentos por número de moradores.">
+          <figcaption>O corte de um prédio: andares, apartamentos e moradores.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/sp-160056-79728-geral.png" width="960" height="540" loading="lazy" alt="Um chunk inteiro do centro de São Paulo visto de cima, antes do surto: avenidas, viadutos e prédios em cores foscas que indicam o uso de cada um.">
+          <figcaption>Um chunk inteiro, antes do surto.</figcaption>
+        </figure>
+        <figure>
+          <img src="img/mundo-mundo.png" width="960" height="540" loading="lazy" alt="Cinco chunks vizinhos de São Paulo vistos de longe, juntos num pedaço contínuo da cidade.">
+          <figcaption>Cinco chunks vizinhos: a cidade é contínua.</figcaption>
+        </figure>
+        <figure class="larga">
+          <img src="img/telas-4k-mapa.png" width="1920" height="1080" loading="lazy" alt="O mapa-múndi numa tela de PC: a grade de chunks com o marcador Você, a legenda dos estados (intacto, em disputa, caído, protegido, congelado) e o painel para escolher Praga ou Defesa e entrar no chunk.">
+          <figcaption>O mapa-múndi no PC.</figcaption>
+        </figure>
+        <figure class="retrato">
+          <img src="img/telas-celular-de-pe-mapa.png" width="540" height="1200" loading="lazy" alt="O mesmo mapa-múndi num celular de pé: a grade de chunks em cima e, embaixo, o painel com a escolha do lado e o botão de entrar.">
+          <figcaption>O mapa-múndi no celular.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="baixar" aria-labelledby="baixar-titulo">
+    <div class="conteudo">
+      <h2 id="baixar-titulo">Baixar</h2>
+      <p>O jogo precisa de internet: ele entra no mapa-múndi do servidor. O servidor só aceita a versão atual. Passo a passo em <a href="instalar.html">Como instalar</a>.</p>
+      <div class="cartoes">
+        <article class="cartao" id="windows">
+          <span class="rotulo">PC</span>
+          <h3>Windows</h3>
+          <p>Windows 10 ou 11, 64 bits. Um zip com o jogo e o atalho <span class="tela">Jogar Surto.bat</span>.</p>
+          <a class="botao botao-principal" href="https://github.com/gmunaro/surto-jogo/releases/latest/download/Surto-Windows.zip">Baixar Surto-Windows.zip</a>
+          <dl class="dados">
+            <div data-tamanho="windows" hidden><dt>Tamanho</dt><dd></dd></div>
+            <div data-sha="windows" hidden><dt>SHA-256</dt><dd></dd></div>
+          </dl>
+          <a href="instalar.html#windows">Como instalar no Windows</a>
+        </article>
+
+        <article class="cartao" id="play">
+          <span class="rotulo">Android</span>
+          <h3>Google Play</h3>
+          <p>Teste fechado, por convite. As atualizações chegam pela Play.</p>
+          <a class="botao botao-principal" data-play-link hidden href="instalar.html#android-play">Abrir o teste na Play</a>
+          <p class="nota" data-play-sem>O teste é só por convite. Sem convite, instale pelo <a href="#apk">APK direto</a>.</p>
+          <a href="instalar.html#android-play">Como entrar no teste</a>
+        </article>
+
+        <article class="cartao" id="apk">
+          <span class="rotulo">Android</span>
+          <h3>APK direto</h3>
+          <p>Android 8 ou mais novo, celular de 64 bits (arm64). É o mesmo app da Play: um atualiza o outro.</p>
+          <a class="botao botao-principal" href="https://github.com/gmunaro/surto-jogo/releases/latest/download/Surto-Android.apk">Baixar Surto-Android.apk</a>
+          <dl class="dados">
+            <div data-tamanho="apk" hidden><dt>Tamanho</dt><dd></dd></div>
+            <div data-sha="apk" hidden><dt>SHA-256</dt><dd></dd></div>
+          </dl>
+          <a href="instalar.html#android-apk">Como instalar o APK</a>
+        </article>
+      </div>
+      <p class="nota acima">macOS, iOS, Linux e navegador não têm versão hoje. Versões anteriores ficam nas <a href="https://github.com/gmunaro/surto-jogo/releases">Releases</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="conteudo">
+    <ul>
+      <li><a href="./">Início</a></li>
+      <li><a href="instalar.html">Como instalar</a></li>
+      <li><a href="privacidade.html">Privacidade</a></li>
+      <li><a href="https://github.com/gmunaro/surto-jogo/releases">Releases</a></li>
+    </ul>
+    <p>Surto é nome provisório. Sem anúncios, sem conta, sem compras.</p>
+  </div>
+</footer>
+</body>
+</html>
